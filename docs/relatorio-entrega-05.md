@@ -2,7 +2,7 @@
 
 **Projeto:** Pac-Man 3D
 **Tecnologia:** Three.js r160 (WebGL), com HTML e módulos ES, sem etapa de build
-**Branch:** `entrega-05-jogabilidade`
+**Repositório:** https://github.com/jlpontes/CgGame (branch `main`, tag `entrega-05`)
 **Como executar:** `python3 -m http.server 8000` na pasta do projeto e abrir `http://localhost:8000` (é preciso internet para baixar o three.js do CDN)
 
 ## 1. Evolução em relação à Entrega 04
@@ -117,7 +117,7 @@ A lógica do jogo não depende do three.js: `Game.js` guarda e atualiza o estado
 CgGame/
 ├── index.html            placar, mensagens, instruções e botão "I"
 ├── css/style.css         estilos do placar, das mensagens e das instruções
-├── tests/game.test.mjs   testes automáticos da lógica (node --test tests/)
+├── tests/game.test.mjs   testes automáticos da lógica (node --test tests/*.mjs)
 ├── docs/                 relatórios e capturas
 └── src/
     ├── main.js           (alterado) controles, HUD, sincronização com a cena 3D e loop
@@ -133,7 +133,7 @@ Fluxo de cada quadro (`renderer.setAnimationLoop` em `main.js`): `game.update(dt
 
 ## 4. Testes
 
-Os testes ficam em `tests/game.test.mjs` e rodam com `node --test tests/`. Os 7 passam:
+Os testes ficam em `tests/game.test.mjs` e rodam com `node --test tests/*.mjs`. Os 7 passam:
 
 1. O Pac-Man anda e não atravessa parede.
 2. Comer pastilhas aumenta a pontuação (10 por pastilha).
@@ -179,7 +179,7 @@ As capturas deste relatório foram geradas do jogo real rodando no Chrome, contr
 | Pontuação coerente, atualizada e visível | Seção 2.3 · placar, pontos flutuantes e barra do poder |
 | Vitória e derrota claras, com reinício | Seção 2.4 |
 | Vídeo de demonstração | Roteiro na seção 5 |
-| Fontes atualizados e recursos para executar | Este repositório, branch `entrega-05-jogabilidade` (README com instruções) |
+| Fontes atualizados e recursos para executar | Este repositório, branch `main`, tag `entrega-05` (README com instruções) |
 
 ## 8. Próximos passos
 

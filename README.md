@@ -45,7 +45,7 @@ Coma todas as pastilhas sem ser pego pelos fantasmas. Pastilhas de poder deixam 
 | `M` | Som liga/desliga |
 | `I` | Mostra/esconde as instruções (também aparecem ao abrir o jogo) |
 
-Pontos: pastilha 10 · pastilha de poder 50 · fantasma 200/400/800/1600 · vida extra aos 10 000. Testes da lógica: `node --test tests/`.
+Pontos: pastilha 10 · pastilha de poder 50 · fantasma 200/400/800/1600 · vida extra aos 10 000. Testes da lógica: `node --test tests/*.mjs`.
 
 ## Controles de câmera e luz (Entrega 03)
 
@@ -68,7 +68,7 @@ CgGame/
 ├── index.html            página da cena, import map do three.js e painel (HUD)
 ├── modelos.html          vitrine dos modelos com grade e eixos
 ├── css/style.css         estilos da página e do painel
-├── tests/                testes automáticos da lógica do jogo (node --test tests/)
+├── tests/                testes automáticos da lógica do jogo (node --test tests/*.mjs)
 ├── docs/                 relatórios das entregas e capturas de tela
 └── src/
     ├── main.js           monta a cena, teclas, redimensionamento e loop de render
